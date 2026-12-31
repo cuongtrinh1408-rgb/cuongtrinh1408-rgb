@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="710" height="440" viewBox="0 0 710 440" role="img" aria-labelledby="title desc">
+<title id="title">Checking the same instruction in two RISC-V cores</title>
+<desc id="desc">The faulty core reads an older value in cycle 5. Both cores overwrite x2 in cycle 8.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2=".25"><stop stop-color="#081a2d"/><stop offset="1" stop-color="#0b293e"/></linearGradient><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".95" fill="#94cad5" opacity=".15"/></pattern></defs>
+<rect x="0" y="0" width="710" height="440" rx="0" fill="url(#bg)" />
+<rect x="0" y="0" width="710" height="440" rx="0" fill="url(#dots)" />
+<text x="306" y="57" fill="#65f0d4" font-size="32" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" letter-spacing="-0.7" >Correct</text>
+<text x="564" y="57" fill="#ffc173" font-size="32" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" letter-spacing="-0.7" >Injected fault</text>
+<path d="M28,83 682,83" fill="none" stroke="#234259" stroke-width="2" />
+<text x="30" y="140" fill="#b5cfe3" font-size="23" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="start" letter-spacing="1.9" >CYCLE 5</text>
+<text x="30" y="175" fill="#f4fbff" font-size="26" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="start" letter-spacing="-0.7" >Execute</text>
+<rect x="187" y="115" width="238" height="68" rx="10" fill="#65f0d4" fill-opacity=".065" stroke="#65f0d4" stroke-opacity=".54" stroke-width="1.8"/>
+<text x="306" y="159" fill="#65f0d4" font-size="30" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="-0.65" >13 + 13 = 26</text>
+<path d="M306,190 306,217" fill="none" stroke="#65f0d4" stroke-width="2.6" />
+<path d="M298 209 l8 9 8 -9" fill="none" stroke="#65f0d4" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="445" y="115" width="238" height="68" rx="10" fill="#ffc173" fill-opacity=".065" stroke="#ffc173" stroke-opacity=".54" stroke-width="1.8"/>
+<text x="564" y="159" fill="#ffc173" font-size="30" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="-0.65" >9 + 9 = 18</text>
+<path d="M564,190 564,217" fill="none" stroke="#ffc173" stroke-width="2.6" />
+<path d="M556 209 l8 9 8 -9" fill="none" stroke="#ffc173" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="30" y="252" fill="#b5cfe3" font-size="23" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="start" letter-spacing="1.9" >CYCLE 7</text>
+<text x="30" y="287" fill="#f4fbff" font-size="26" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="start" letter-spacing="-0.7" >Write back</text>
+<rect x="187" y="227" width="238" height="68" rx="10" fill="#65f0d4" fill-opacity=".065" stroke="#65f0d4" stroke-opacity=".54" stroke-width="1.8"/>
+<text x="306" y="271" fill="#65f0d4" font-size="30" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="-0.65" >x2 = 26</text>
+<path d="M306,302 306,329" fill="none" stroke="#65f0d4" stroke-width="2.6" />
+<path d="M298 321 l8 9 8 -9" fill="none" stroke="#65f0d4" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="445" y="227" width="238" height="68" rx="10" fill="#ffc173" fill-opacity=".065" stroke="#ffc173" stroke-opacity=".54" stroke-width="1.8"/>
+<text x="564" y="271" fill="#ffc173" font-size="30" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="-0.65" >x2 = 18</text>
+<path d="M564,302 564,329" fill="none" stroke="#ffc173" stroke-width="2.6" />
+<path d="M556 321 l8 9 8 -9" fill="none" stroke="#ffc173" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="30" y="364" fill="#b5cfe3" font-size="23" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="start" letter-spacing="1.9" >CYCLE 8</text>
+<text x="30" y="399" fill="#f4fbff" font-size="26" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="start" letter-spacing="-0.7" >Clear x2</text>
+<rect x="187" y="339" width="238" height="68" rx="10" fill="#c3daeb" fill-opacity=".065" stroke="#c3daeb" stroke-opacity=".54" stroke-width="1.8"/>
+<text x="306" y="383" fill="#f4fbff" font-size="30" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="-0.65" >x2 = 0</text>
+<rect x="445" y="339" width="238" height="68" rx="10" fill="#c3daeb" fill-opacity=".065" stroke="#c3daeb" stroke-opacity=".54" stroke-width="1.8"/>
+<text x="564" y="383" fill="#f4fbff" font-size="30" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="-0.65" >x2 = 0</text>
+</svg>

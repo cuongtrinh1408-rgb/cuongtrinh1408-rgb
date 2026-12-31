@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="300" viewBox="0 0 620 300" role="img" aria-labelledby="title desc">
+<title id="title">Full adder truth table</title>
+<desc id="desc">The eight input combinations are shown in ngspice simulation order. The two waveforms represent the sampled sum and carry-out bits for each input.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2=".25"><stop stop-color="#081a2d"/><stop offset="1" stop-color="#0b293e"/></linearGradient><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".95" fill="#94cad5" opacity=".15"/></pattern></defs>
+<rect x="0" y="0" width="620" height="300" rx="0" fill="url(#bg)" />
+<rect x="0" y="0" width="620" height="300" rx="0" fill="url(#dots)" />
+<text x="28" y="45" fill="#f4fbff" font-size="25" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="start" letter-spacing="0" >ngspice</text>
+<text x="592" y="45" fill="#b5cfe3" font-size="20" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="end" letter-spacing="1.25" >8 INPUT CASES</text>
+<path d="M121,72 121,230" fill="none" stroke="#234259" stroke-width="1.4" stroke-dasharray="4 5"/>
+<path d="M180.6,72 180.6,230" fill="none" stroke="#234259" stroke-width="1.4" stroke-dasharray="4 5"/>
+<path d="M240.2,72 240.2,230" fill="none" stroke="#234259" stroke-width="1.4" stroke-dasharray="4 5"/>
+<path d="M299.8,72 299.8,230" fill="none" stroke="#234259" stroke-width="1.4" stroke-dasharray="4 5"/>
+<path d="M359.4,72 359.4,230" fill="none" stroke="#234259" stroke-width="1.4" stroke-dasharray="4 5"/>
+<path d="M419,72 419,230" fill="none" stroke="#234259" stroke-width="1.4" stroke-dasharray="4 5"/>
+<path d="M478.6,72 478.6,230" fill="none" stroke="#234259" stroke-width="1.4" stroke-dasharray="4 5"/>
+<path d="M538.2,72 538.2,230" fill="none" stroke="#234259" stroke-width="1.4" stroke-dasharray="4 5"/>
+<path d="M597.8,72 597.8,230" fill="none" stroke="#234259" stroke-width="1.4" stroke-dasharray="4 5"/>
+<text x="28" y="116" fill="#65f0d4" font-size="23" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="start" letter-spacing="0" >Sum</text>
+<path d="M121,83 597.8,83" fill="none" stroke="#234259" stroke-width="1.5" />
+<path d="M121,133 597.8,133" fill="none" stroke="#234259" stroke-width="1.5" />
+<path d="M121,133 180.6,133 180.6,83 240.2,83 240.2,133 299.8,133 299.8,83 359.4,83 359.4,133 419,133 419,83 478.6,83 478.6,133 538.2,133 538.2,83 597.8,83" fill="none" stroke="#65f0d4" stroke-width="4" stroke-linejoin="round"/>
+<text x="150.8" y="115" fill="#f4fbff" font-size="20" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="0" >0</text>
+<text x="210.4" y="115" fill="#f4fbff" font-size="20" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="0" >1</text>
+<text x="270" y="115" fill="#f4fbff" font-size="20" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="0" >0</text>
+<text x="329.6" y="115" fill="#f4fbff" font-size="20" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="0" >1</text>
+<text x="389.2" y="115" fill="#f4fbff" font-size="20" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="0" >0</text>
+<text x="448.8" y="115" fill="#f4fbff" font-size="20" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="0" >1</text>
+<text x="508.4" y="115" fill="#f4fbff" font-size="20" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="0" >0</text>
+<text x="568" y="115" fill="#f4fbff" font-size="20" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="0" >1</text>
+<text x="28" y="202" fill="#ffc173" font-size="23" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="start" letter-spacing="0" >Carry</text>
+<path d="M121,169 597.8,169" fill="none" stroke="#234259" stroke-width="1.5" />
+<path d="M121,219 597.8,219" fill="none" stroke="#234259" stroke-width="1.5" />
+<path d="M121,219 180.6,219 180.6,219 240.2,219 240.2,169 299.8,169 299.8,169 359.4,169 359.4,169 419,169 419,219 478.6,219 478.6,169 538.2,169 538.2,219 597.8,219" fill="none" stroke="#ffc173" stroke-width="4" stroke-linejoin="round"/>
+<text x="150.8" y="201" fill="#f4fbff" font-size="20" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="0" >0</text>
+<text x="210.4" y="201" fill="#f4fbff" font-size="20" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="0" >0</text>
+<text x="270" y="201" fill="#f4fbff" font-size="20" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="0" >1</text>
+<text x="329.6" y="201" fill="#f4fbff" font-size="20" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="0" >1</text>
+<text x="389.2" y="201" fill="#f4fbff" font-size="20" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="0" >1</text>
+<text x="448.8" y="201" fill="#f4fbff" font-size="20" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="0" >0</text>
+<text x="508.4" y="201" fill="#f4fbff" font-size="20" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="0" >1</text>
+<text x="568" y="201" fill="#f4fbff" font-size="20" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="0" >0</text>
+<text x="28" y="269" fill="#b5cfe3" font-size="19" font-weight="400" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="start" letter-spacing="0" >A B Cᵢ</text>
+<text x="150.8" y="269" fill="#b5cfe3" font-size="21" font-weight="400" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="0" >000</text>
+<text x="210.4" y="269" fill="#b5cfe3" font-size="21" font-weight="400" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="0" >001</text>
+<text x="270" y="269" fill="#b5cfe3" font-size="21" font-weight="400" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="0" >101</text>
+<text x="329.6" y="269" fill="#b5cfe3" font-size="21" font-weight="400" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="0" >111</text>
+<text x="389.2" y="269" fill="#b5cfe3" font-size="21" font-weight="400" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="0" >011</text>
+<text x="448.8" y="269" fill="#b5cfe3" font-size="21" font-weight="400" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="0" >010</text>
+<text x="508.4" y="269" fill="#b5cfe3" font-size="21" font-weight="400" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="0" >110</text>
+<text x="568" y="269" fill="#b5cfe3" font-size="21" font-weight="400" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="0" >100</text>
+</svg>

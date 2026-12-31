@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="294" viewBox="0 0 1200 294" role="img" aria-labelledby="title desc">
+<title id="title">One wrong ADD, two identical final register states</title>
+<desc id="desc">Forwarding the latest operand gives 26. Injecting a priority fault gives 18. Each core writes its result to x2 in cycle 7. The next instruction clears x2 in both cores in cycle 8.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2=".25"><stop stop-color="#081a2d"/><stop offset="1" stop-color="#0b293e"/></linearGradient><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".95" fill="#94cad5" opacity=".15"/></pattern></defs>
+<rect x="0" y="0" width="1200" height="294" rx="0" fill="url(#bg)" />
+<rect x="0" y="0" width="1200" height="294" rx="0" fill="url(#dots)" />
+<text x="412" y="48" fill="#b5cfe3" font-size="23" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="2.6" >CYCLE 5</text>
+<text x="412" y="85" fill="#f4fbff" font-size="29" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" letter-spacing="-0.25" >Execute</text>
+<text x="719" y="48" fill="#b5cfe3" font-size="23" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="2.6" >CYCLE 7</text>
+<text x="719" y="85" fill="#f4fbff" font-size="29" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" letter-spacing="-0.25" >Write back</text>
+<text x="1023" y="48" fill="#b5cfe3" font-size="23" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="2.6" >CYCLE 8</text>
+<text x="1023" y="85" fill="#f4fbff" font-size="29" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" letter-spacing="-0.25" >Clear x2</text>
+<path d="M48,105 1154,105" fill="none" stroke="#234259" stroke-width="1.7" />
+<rect x="43" y="138" width="6" height="34" rx="3" fill="#65f0d4" />
+<text x="65" y="165" fill="#65f0d4" font-size="30" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="start" letter-spacing="-0.5" >Correct</text>
+<path d="M537,155 605,155" fill="none" stroke="#65f0d4" stroke-width="2.5" opacity=".74"/>
+<path d="M599 148 l10 7 -10 7" fill="none" stroke="#65f0d4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M823,155 908,155" fill="none" stroke="#65f0d4" stroke-width="2.5" opacity=".74"/>
+<path d="M902 148 l10 7 -10 7" fill="none" stroke="#65f0d4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="292" y="124" width="240" height="62" rx="10" fill="#65f0d4" fill-opacity=".065" stroke="#65f0d4" stroke-opacity=".48" stroke-width="1.4"/>
+<text x="412" y="166" fill="#65f0d4" font-size="31" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="-0.45" >13 + 13 = 26</text>
+<rect x="621" y="124" width="196" height="62" rx="10" fill="#65f0d4" fill-opacity=".065" stroke="#65f0d4" stroke-opacity=".48" stroke-width="1.4"/>
+<text x="719" y="166" fill="#65f0d4" font-size="31" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="-0.45" >x2 = 26</text>
+<rect x="925" y="124" width="196" height="62" rx="10" fill="#c3daeb" fill-opacity=".065" stroke="#c3daeb" stroke-opacity=".48" stroke-width="1.4"/>
+<text x="1023" y="166" fill="#f4fbff" font-size="31" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="-0.45" >x2 = 0</text>
+<rect x="43" y="222" width="6" height="34" rx="3" fill="#ffc173" />
+<text x="65" y="249" fill="#ffc173" font-size="30" font-weight="700" font-family="Arial, Helvetica, sans-serif" text-anchor="start" letter-spacing="-0.5" >Injected fault</text>
+<path d="M537,239 605,239" fill="none" stroke="#ffc173" stroke-width="2.5" opacity=".74"/>
+<path d="M599 232 l10 7 -10 7" fill="none" stroke="#ffc173" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M823,239 908,239" fill="none" stroke="#ffc173" stroke-width="2.5" opacity=".74"/>
+<path d="M902 232 l10 7 -10 7" fill="none" stroke="#ffc173" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="292" y="208" width="240" height="62" rx="10" fill="#ffc173" fill-opacity=".065" stroke="#ffc173" stroke-opacity=".48" stroke-width="1.4"/>
+<text x="412" y="250" fill="#ffc173" font-size="31" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="-0.45" >9 + 9 = 18</text>
+<rect x="621" y="208" width="196" height="62" rx="10" fill="#ffc173" fill-opacity=".065" stroke="#ffc173" stroke-opacity=".48" stroke-width="1.4"/>
+<text x="719" y="250" fill="#ffc173" font-size="31" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="-0.45" >x2 = 18</text>
+<rect x="925" y="208" width="196" height="62" rx="10" fill="#c3daeb" fill-opacity=".065" stroke="#c3daeb" stroke-opacity=".48" stroke-width="1.4"/>
+<text x="1023" y="250" fill="#f4fbff" font-size="31" font-weight="700" font-family="'Liberation Mono', 'Courier New', monospace" text-anchor="middle" letter-spacing="-0.45" >x2 = 0</text>
+</svg>
