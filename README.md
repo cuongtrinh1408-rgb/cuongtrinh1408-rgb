@@ -1,16 +1,18 @@
 <a href="https://www.linkedin.com/in/trinh-cuong-a653802b4/"><picture><source media="(max-width: 600px)" srcset="assets/banner-mobile.svg"><img src="assets/banner.svg" width="100%" alt="Cuong Trinh Le Chi — Electrical engineering, digital design, circuit simulation, and hardware test"></picture></a>
 
-I’m pursuing an M.S. in Electrical Engineering at the **University of Bridgeport** and seeking a **Summer 2027 semiconductor internship**. [Connect with me on LinkedIn](https://www.linkedin.com/in/trinh-cuong-a653802b4/)
+I design and test digital hardware, from a **28-transistor CMOS full adder** simulated in SPICE to a **five-stage RISC-V core** written in Verilog. Before graduate school, I spent four years in industrial automation in Vietnam. Most recently, I designed and commissioned controls for three motor assembly machines at Mabuchi Motor.
 
-Before graduate school, I spent four years working on automated production lines in Vietnam. When a machine stopped, I needed to know which step failed first. I ask the same question when debugging a processor.
+I’m pursuing an M.S. in Electrical Engineering at the University of Bridgeport and expect to graduate in September 2028. I’m **open to Summer 2027 internships across the semiconductor industry**, including IC design, verification, validation, and test.
+
+**[LinkedIn](https://www.linkedin.com/in/trinh-cuong-a653802b4/)** · [RISC-V processor](https://github.com/cuongtrinh1408-rgb/5-Stage-Pipelined-RISC-V-Core-with-Forwarding-Hazard-Detection) · [CMOS full adder](https://github.com/cuongtrinh1408-rgb/28T-CMOS-Full-Adder) · [Thermal testing](https://github.com/cuongtrinh1408-rgb/Heater-Control-and-Thermal-Testing)
 
 ## [5-Stage Pipelined RISC-V Core with Forwarding & Hazard Detection](https://github.com/cuongtrinh1408-rgb/5-Stage-Pipelined-RISC-V-Core-with-Forwarding-Hazard-Detection)
 
-I extended my [single-cycle processor](https://github.com/cuongtrinh1408-rgb/32-bit-Single-Cycle-RISC-V-Processor) into a 32-bit Verilog pipeline that supports 15 RV32I instructions. Across [16 test programs](https://github.com/cuongtrinh1408-rgb/5-Stage-Pipelined-RISC-V-Core-with-Forwarding-Hazard-Detection/blob/main/docs/comparison.csv), forwarding reduced simulated cycles from 1,198 to 981 (**18.1%**) and data stalls from 239 to 22.
+I extended my [single-cycle processor](https://github.com/cuongtrinh1408-rgb/32-bit-Single-Cycle-RISC-V-Processor) into a 32-bit pipeline that supports 15 RV32I instructions. Across [16 test programs](https://github.com/cuongtrinh1408-rgb/5-Stage-Pipelined-RISC-V-Core-with-Forwarding-Hazard-Detection/blob/main/docs/comparison.csv), forwarding reduced the simulated cycle count by **18.1%** (1,198 to 981) and cut data stalls from 239 to 22.
 
 **How can a processor get a sum wrong and still finish with every register correct?**
 
-I tested my Python checker by reversing the forwarding priority in a copy of the core. It caught the first mismatch in **cycle 5**, when `ADD` used 9 instead of 13 for both inputs. By cycle 8, both cores had cleared `x2`. A final register check would have missed the error.
+I deliberately reversed the forwarding priority in a copy of the core. My Python checker caught the first mismatch in **cycle 5**, when `ADD` used 9 instead of 13 for both inputs. By cycle 8, both cores had cleared `x2`. A final register check would have missed the error.
 
 <a href="https://github.com/cuongtrinh1408-rgb/5-Stage-Pipelined-RISC-V-Core-with-Forwarding-Hazard-Detection/blob/main/docs/waves/priority.png"><picture><source media="(max-width: 600px)" srcset="assets/forwarding-mobile.svg"><img src="assets/forwarding.svg" width="100%" alt="In cycle 5 the correct core adds 13 and 13 to get 26. The faulty core adds 9 and 9 to get 18. They write the results to x2 in cycle 7 and both clear x2 in cycle 8."></picture></a>
 
@@ -37,5 +39,5 @@ I tested my Python checker by reversing the forwarding priority in a copy of the
 
 ## Industrial experience
 
-- **Mabuchi Motor Vietnam** · Electrical Design Engineer<br>I programmed controls for three motor assembly machines and linked a Keyence controller to a Yamaha robot. Operator displays showed the step where the robot stopped.
+- **Mabuchi Motor Vietnam** · Electrical Design Engineer<br>I linked a Keyence controller to a Yamaha robot and wrote retry and homing logic to recover from common faults. I built displays that showed operators exactly where the sequence stopped.
 - **Shiseido Vietnam** · Maintenance Engineer<br>I replaced manual production logs with an Arduino gateway that sent data from seven machines to a SQL database. I also designed and installed an automatic cap feeder.
